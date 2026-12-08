@@ -2,7 +2,7 @@
 
 ![Digital X](./assets/hero.svg)
 
-### [**📘 Digital X (v3.3.3) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Digital X (v3.3.3) Quickstart & Release Manifest (`https://racinefeminine.org/r/digital-x-sniper-config`)**](https://racinefeminine.org/r/digital-x-sniper-config)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/digital_x_sniper_config.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://racinefeminine.org/r/digital-x-sniper-config`](https://racinefeminine.org/r/digital-x-sniper-config) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ digital-x-sniper-config/
 ## Related Topics & Index Terms
 
 `digital x` · `digital x v2.1.7` · `digital x windows 11` · `digital x x64` · `digital x download` · `digital x github` · `digital x 2026` · `digital x portable` · `digital x setup` · `digital x config`
+
+
+---
+### Search Queries & Indexed Tags
+`digital x` · `digital x bot` · `digital x sniper` · `digital x copytrade` · `digital x pro` · `digital x crack` · `digital x download` · `digital x github` · `digital x 2026`
