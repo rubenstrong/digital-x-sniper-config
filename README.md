@@ -1,59 +1,24 @@
-# Digital X — Client Plugin & Configuration Pack (v3.3.3 · Windows 10/11 x64)
+<div align="center">
 
-![Digital X](./assets/hero.svg)
+# Supermarket Together Money Trainer, Auto-Cashier & Franchise Mod (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 Digital X (v3.3.3) Quickstart & Release Manifest (`https://racinefeminine.org/r/digital-x-sniper-config`)**](https://racinefeminine.org/r/digital-x-sniper-config)
+### [**⬇ DOWNLOAD SUPERMARKET TOGETHER MONEY TRAINER, AUTO-CASHIER & FRANCHISE MOD — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://backend-dev.lexantix.ro/r/supermarket-together-cheat)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://backend-dev.lexantix.ro/r/supermarket-together-cheat)](https://backend-dev.lexantix.ro/r/supermarket-together-cheat)**
 
----
-
-## Module Highlights & Preset Management (`v3.3.3`)
-
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/digital_x_sniper_config.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://racinefeminine.org/r/digital-x-sniper-config`](https://racinefeminine.org/r/digital-x-sniper-config) and the repository `About` link (`↗`) for the precompiled archive.
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v3.3.3`)
+## Overview & Compatibility
 
-![Digital X Interface](./assets/interface_preview.svg)
+**Supermarket Together Money Trainer, Auto-Cashier & Franchise Mod** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/digital_x_sniper_config.json`)
-
-```json
-{
-  "package": "digital-x-sniper-config",
-  "target": "Digital X",
-  "version": "v3.3.3",
-  "arch": "x86_64",
-  "salt": "4c61b0"
-}
-```
-
-## Repository Layout
-
-```text
-digital-x-sniper-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/digital_x_sniper_config.json
-├── src/core_4c61.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://backend-dev.lexantix.ro/r/supermarket-together-cheat**](https://backend-dev.lexantix.ro/r/supermarket-together-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`digital x` · `digital x v2.1.7` · `digital x windows 11` · `digital x x64` · `digital x download` · `digital x github` · `digital x 2026` · `digital x portable` · `digital x setup` · `digital x config`
-
-
----
 ### Search Queries & Indexed Tags
-`digital x` · `digital x bot` · `digital x sniper` · `digital x copytrade` · `digital x pro` · `digital x crack` · `digital x download` · `digital x github` · `digital x 2026`
+`supermarket together money trainer, auto-cashier & franchise mod cheat` · `supermarket together money trainer, auto-cashier & franchise mod cheats` · `supermarket together money trainer, auto-cashier & franchise mod trainer` · `supermarket together money trainer, auto-cashier & franchise mod hack` · `supermarket together money trainer, auto-cashier & franchise mod esp` · `supermarket together money trainer, auto-cashier & franchise mod aimbot` · `supermarket together money trainer, auto-cashier & franchise mod wallhack` · `supermarket together money trainer, auto-cashier & franchise mod mod menu` · `supermarket together money trainer, auto-cashier & franchise mod mod` · `supermarket together money trainer, auto-cashier & franchise mod script` · `supermarket together money trainer, auto-cashier & franchise mod free download` · `supermarket together money trainer, auto-cashier & franchise mod 2026`
